@@ -1,71 +1,54 @@
 <!DOCTYPE html>
 <html>
-    <head>
-        <title> form </title>
-    </head>
-    <body>
-        <h1>
-            Black hat hacker
-        </h1>
-      <img src="./hacker-alert-warning-sign-cybersecurity-260nw-2610062313.webp"width="220" height="150">  
-        <form>
-            <p>Which bank do you wants to hack</p>
-            <input type="radio" name="bank" value="Mezaan bank" checked="checked" /> Mezaan bank
-            <input type="radio" name="bank" value="al-habib bank" /> al-habib bank
-            <input type="radio" name="bank" value="allied bank" /> allied bank 
-        </form>
-            <form>
+<head>
+    <title>Sign Up Form</title>
+</head>
+<body>
 
+    <h1>Sign Up</h1>
 
-            <img src="./bank-icon-vector-sign-symbol-isolated-white-background-bank-logo-concept-bank-icon-vector-isolated-white-background-134167171.webp" width="220" height="150">
+    <form>
+       <p>enter username</p>
+        <input type="text" name="username" placeholder="Username" required>
+    <p>enter email</p>
+        <input type="email" name="email" placeholder="Email" required>
+     <p>enter password</p>
+        <input type="password" name="password" placeholder="Password" required>
 
-        
-            <p>what your purpose for hacking</p>
-            <textarea name="hacking purpose" cols="20" rows="5">enter your entire plan</textarea>
-        
-        <h2>
-            Lets start
-        </h2>
-        <p>enter email for contact</p>
-        <input type="email" name="contact" placeholder="enter email">
-        <p>enter password</p>
-         <input type="password" name="password" placeholder="enter password">
-         <p>enter your dummy name for contact</p>
-
-         <input type="text" name="id" placeholder="name">
-         
-
-         <p> In which currency do you want money
-         <br />
-          <input type="checkbox" name="currency"  value="PKR" checked="checked" /> PKR
-          <input type="checkbox" name="currency"  value="Riyal" /> Riyal
-          <input type="checkbox" name="currency"  value="Dollar" />Dollar
-        </p>
-    
-    
         <p>
-             which device you are using 
-
+            <label>Date of Birth</label>
+            <input type="date" name="Date of Birth">
         </p>
-        <select name="device">
-             <option value="computer">computer</option>
-             <option value="laptop">laptop</option>
-             <option value="macbook">macbook</option>
-        </select>
-    
-    
-        <p>enter your current </p>
-        <label for="currency"> current date for currency
 
-        </label>
-        <input type="date" name="date" min="2026-04-22" max="2026-12-31">
-        <input type="submit" value="submit">
+        <p>gender</p>
+            <input type="radio" name="gender" value="male"> Male
+            <input type="radio" name="gender" value="female"> Female
+        
+
+        <p>
+            <input type="checkbox" name="hobby" value="gaming"> Gaming
+            <input type="checkbox" name="hobby" value="reading"> Reading
+            <input type="checkbox" name="hobby" value="sports"> Sports
+        </p>
+
+        <p>country</p>
+            <select name="country">
+                <option>Pakistan</option>
+                <option>India</option>
+                <option>USA</option>
+            </select>
+        
+
+        
+
+         <p><b>info about you</b></p>
+            <textarea name="about" rows="3" placeholder="About You"></textarea>
+        
+
+        <p><input type="submit" value="submit"></p>
 
     </form>
-    <p>
-        <b>Security alert</b>
-    </p>
     <a href="./index.html">Go Back</a>
-        
-    </body>
+
+</body>
 </html>
